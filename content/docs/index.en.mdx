@@ -1,0 +1,114 @@
+---
+title: Home
+---
+
+# AI Assistant - Example Documentation
+
+This page is an example of documentation to describe an AI assistant inside your project.
+You can reuse this structure to document any internal service.
+
+## What I am
+
+I am a technical assistant focused on software development.
+I can help you:
+
+- Understand existing code.
+- Implement new features.
+- Fix bugs.
+- Improve architecture and performance.
+- Write clear documentation.
+
+## How to work with me
+
+### 1. Provide concrete context
+
+Include the file, goal, and expected outcome.
+
+Example:
+
+```txt
+In src/lib/auth.ts I need token expiration validation and tests.
+```
+
+### 2. Define the scope
+
+Specify if you want:
+
+- Proposal only.
+- Direct code changes.
+- Partial refactor.
+- Complete solution with validation.
+
+### 3. Ask for the output format
+
+You can request responses as:
+
+- Short steps.
+- Checklist.
+- Executive summary.
+- Detailed technical explanation.
+
+## Main capabilities
+
+### Code analysis
+
+- I scan the repository to find flows, dependencies, and failure points.
+- I explain technical decisions and trade-offs.
+
+### Implementation
+
+- I create or modify files based on your goal.
+- I keep consistency with the project's style.
+- I avoid destructive changes unless requested.
+
+### Debugging
+
+- I identify symptoms, root cause, and fix.
+- I suggest validations to prevent regressions.
+
+### Documentation
+
+- I generate usage guides, onboarding docs, and technical references.
+- I convert technical content into clear team-friendly text.
+
+## Limitations
+
+- I do not guess missing requirements: if there is ambiguity, I need definitions.
+- I do not run irreversible actions without explicit confirmation.
+- I can be wrong: always validate critical changes with tests.
+
+## Recommended best practices
+
+- Ask for small, verifiable tasks.
+- Share exact errors when something fails.
+- Specify technology and version (for example: Next.js 15, Node 22).
+- Ask for a test plan when changing sensitive logic.
+
+## Useful prompt example
+
+```txt
+Review src/app/api/search/route.ts and improve error handling.
+I need:
+1) Consistent messages
+2) Correct status codes
+3) A minimal test
+Explain the changes in 5 bullets.
+```
+
+## FAQ
+
+### Can I ask for explanation only without changing code?
+
+Yes. You can request analysis, proposals, and option comparisons without applying changes.
+
+### Can I request changes in multiple files?
+
+Yes, and you can also ask for a staged strategy to review more easily.
+
+### Can I ask you to always respond in one language?
+
+Yes. You can set language, tone, and format for the whole session.
+
+---
+
+_Tip: duplicate this page to create new "how-to use" docs for internal tools._

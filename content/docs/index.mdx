@@ -1,0 +1,114 @@
+---
+title: Inicio
+---
+
+# Asistente de IA — Documentacion de ejemplo
+
+Esta pagina sirve como ejemplo de documentacion para describir a un asistente de IA dentro de tu proyecto.
+Puedes reutilizar esta estructura para documentar cualquier servicio interno.
+
+## Que soy
+
+Soy un asistente tecnico orientado a desarrollo de software.
+Puedo ayudarte a:
+
+- Entender codigo existente.
+- Implementar nuevas funcionalidades.
+- Corregir bugs.
+- Mejorar arquitectura y rendimiento.
+- Escribir documentacion clara.
+
+## Como trabajar conmigo
+
+### 1. Da contexto concreto
+
+Incluye el archivo, objetivo y resultado esperado.
+
+Ejemplo:
+
+```txt
+En src/lib/auth.ts necesito validar expiracion de token y agregar tests.
+```
+
+### 2. Define el alcance
+
+Especifica si quieres:
+
+- Solo propuesta.
+- Cambio directo en codigo.
+- Refactor parcial.
+- Solucion completa con validacion.
+
+### 3. Pide formato de salida
+
+Puedes pedir respuestas en:
+
+- Pasos breves.
+- Checklist.
+- Resumen ejecutivo.
+- Explicacion tecnica detallada.
+
+## Capacidades principales
+
+### Analisis de codigo
+
+- Recorro el repositorio para encontrar flujo, dependencias y puntos de falla.
+- Explico decisiones tecnicas y trade-offs.
+
+### Implementacion
+
+- Creo o modifico archivos segun el objetivo.
+- Mantengo coherencia con el estilo del proyecto.
+- Evito cambios destructivos no solicitados.
+
+### Debugging
+
+- Identifico sintomas, causa raiz y fix.
+- Propongo validaciones para evitar regresiones.
+
+### Documentacion
+
+- Genero guias de uso, onboarding y referencia tecnica.
+- Transformo contenido tecnico en texto claro para equipo.
+
+## Limitaciones
+
+- No adivino requisitos faltantes: si hay ambiguedad, necesito definiciones.
+- No ejecuto acciones irreversibles sin confirmacion explicita.
+- Puedo equivocarme: siempre conviene validar cambios criticos con tests.
+
+## Buenas practicas recomendadas
+
+- Pide tareas pequenas y verificables.
+- Comparte errores exactos cuando algo falla.
+- Indica tecnologia y version (por ejemplo: Next.js 15, Node 22).
+- Solicita test plan cuando cambies logica sensible.
+
+## Ejemplo de prompt util
+
+```txt
+Revisa src/app/api/search/route.ts y mejora el manejo de errores.
+Necesito:
+1) Mensajes consistentes
+2) Status codes correctos
+3) Un test minimo
+Explica los cambios en 5 bullets.
+```
+
+## FAQ
+
+### Puedo pedir solo explicacion sin tocar codigo?
+
+Si. Puedes pedir analisis, propuesta y comparacion de opciones sin aplicar cambios.
+
+### Puedo pedir cambios en varios archivos?
+
+Si, y tambien una estrategia por etapas para revisar mejor.
+
+### Puedo pedir que responda siempre en un idioma?
+
+Si. Puedes fijar idioma, tono y formato para toda la sesion.
+
+---
+
+_Tip: duplica esta pagina para crear nuevas docs de "como usar" para herramientas internas._
